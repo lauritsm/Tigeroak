@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tigeroak</title>
+<meta name="description" content="tigeroak tour dates and info">
+<style>
+  :root {
+    --ink: #111111;
+    --paper: #fdfdfb;
+    --line: #dddad2;
+    --muted: #6b6b66;
+    --photo-width: 95%; /* change this to resize the photo, e.g. 400px or 60% */
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a {
+    color: var(--ink);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-color: var(--line);
+  }
+  a:hover { text-decoration-color: var(--ink); }
+
+  main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+
+  header h1 {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: 700;
+    font-size: 26px;
+    letter-spacing: 0.02em;
+    margin: 0 0 4px;
+  }
+
+  nav {
+    margin: 8px 0 56px;
+    font-size: 15px;
+  }
+  nav a {
+    margin-right: 16px;
+    text-decoration: none;
+    color: var(--muted);
+  }
+  nav a:hover { color: var(--ink); }
+
+  .photo {
+    width: var(--photo-width);
+    margin-bottom: 48px;
+  }
+  .photo img {
+    width: 100%;
+    display: block;
+    border-radius: 2px;
+  }
+
+  .video-wrap {
+  width: var(--photo-width);
+  aspect-ratio: 16 / 9;
+  margin-bottom: 48px;
+}
+.video-wrap iframe {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border: 0;
+}
+
+  .bandcamp-wrap {
+  width: var(--photo-width);
+  margin-bottom: 48px;
+}
+.bandcamp-wrap iframe {
+  width: 100%;
+  height: 120px;
+  border: 0;
+}
+  
+  section { margin-bottom: 56px; }
+
+  section h2 {
+    font-size: 13px;
+    text-transform: lowercase;
+    color: var(--muted);
+    font-weight: 400;
+    margin: 0 0 20px;
+    letter-spacing: 0.03em;
+  }
+
+  .bio p {
+    margin: 0 0 16px;
+    width: var(--photo-width);
+    font-size: 13px;
+    text-align: justify;
+    text-align-last: justify;
+  }
+
+  .tour-label,
+  .section-label {
+    margin: 0 0 20px;
+    font-size: 17px;
+    font-weight: 700;
+  }
+
+  .show {
+    display: block;
+    margin: 0 0 6px;
+  }
+
+  .show a {
+    color: #1a0dab;
+    text-decoration: underline;
+    text-decoration-color: #1a0dab;
+  }
+  .show a:hover { color: #100785; }
+
+  .show .played {
+    color: var(--muted);
+    text-decoration: line-through;
+  }
+
+  .show .soon {
+    color: var(--muted);
+    text-decoration: none;
+  }
+
+  footer {
+    font-size: 15px;
+    color: var(--ink);
+  }
+  footer a { color: var(--ink); margin-right: 16px; }
+
+  @media (max-width: 480px) {
+    main { padding: 40px 20px 72px; }
+    .show { flex-wrap: wrap; }
+    .show .tix { width: 100%; order: 3; margin-top: 4px; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <div class="photo">
+    <img src="images/band-photo.jpg" alt="Tigeroak">
+  </div>
+
+  <section id="shows">
+    <p class="tour-label">2026/2027 album tour</p>
+    <div class="shows" id="shows-list"></div>
+  </section>
+  
+  <p class="section-label">listen to our new album here <3</p>
+  
+  <div class="bandcamp-wrap">
+    <iframe src="https://bandcamp.com/EmbeddedPlayer/album=1063560877/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/" seamless></iframe>
+  </div>
+  
+  <p class="section-label">about</p>
+  <section id="about" class="bio">
+
+    <p>Tigeroak welcomes you with open arms into their music and into the friendship between the band members, so evident when they take the stage. Love, longing, identity and hope are recurring themes, explored through the sounds of 2000s neo-soul, electronic ambience, acoustic jazz and poetic lyrics.</p>
+    <p>Presence, both on stage and in the music itself, is at the heart of the project. Tigeroak approaches songwriting and musical interplay freely and intuitively, allowing ideas to evolve organically before being distilled into a dynamic and vibrant live experience.</p>
+    <p>Everything Once, released in November 2026, is the band’s second studio album. Both the album and the band’s live performances have received excellent reviews. As Mads Kornum writes in All That, Tigeroak has a special ability to create “a warm, enveloping atmosphere that is well worth immersing yourself in.”</p>
+    <p>Tigeroak has taken its music across borders, performing in China, France, Norway, Switzerland and Germany, among more than 100 concerts over the past three years.</p>
+    <p>Through a collective creative process and an organic, genre-defying sound, Tigeroak occupies a distinctive place in the music scene. With Anna Prinds’ vocals at the forefront, flowing directly and effortlessly from the heart, the band creates melodies and atmospheres with an almost effortless lightness. Their music feels weightless and organic, like dreams or memories.</p>
+    <p>Laurits Steen Møberg - guitar+prod</p>
+    <p>Anna Prinds - voice</p>
+    <p>Martine Bak Toldam - keys</p>
+    <p>Elias HP - bass</p>
+    <p>Jakob Marker - drums</p>
+    
+  </section>
+  <div class="video-wrap">
+    <iframe src="https://www.youtube.com/embed/4S-9EDoqyJI?start=1077" title="tigeroak" allowfullscreen></iframe>
+  </div>
+
+  <footer id="contact">
+  <p>booking: kontakt@loabooking.dk</p>
+    <a href="https://tigeroak.bandcamp.com/album/stay-close" target="_blank" rel="noopener">bandcamp</a>
+    <a href="https://www.instagram.com/tigeroakmusic/" target="_blank" rel="noopener">instagram</a>
+  </footer>
+
+</main>
+
+<script>
+  // ---------------------------------------------------------------
+  // TOUR DATES — edit this list only. Nothing else in the file needs
+  // to change when you add, remove, or update a show.
+  //
+  // url: paste the ticket link between the quotes, e.g. "https://...".
+  //      Leave it as "" (empty) if tickets aren't on sale yet — the
+  //      site will show "tickets soon" instead of a broken link.
+  // ---------------------------------------------------------------
+  const shows = [
+    { when: "nov 5",  venue: "Fermaten",          city: "Herning",   url: "played" },
+    { when: "nov 6",  venue: "Buddhas Jazzclub",  city: "Hillerød",  url: "played" },
+    { when: "nov 7",  venue: "Gnisten",           city: "Ry",        url: "played" },
+    { when: "nov 12", venue: "Huset",             city: "Aalborg",   url: "played" },
+    { when: "nov 13", venue: "DR Koncertsalen",   city: "København", url: "played" },
+    { when: "nov 14", venue: "JB10",              city: "Næstved",   url: "played" },
+    { when: "nov 17", venue: "(support, ULD) Store Vega",            city: "København", url: "played" },
+    { when: "nov 18", venue: "(support, ULD) Train",                 city: "Århus",     url: "played" },
+    { when: "nov 19", venue: "Godset",            city: "Kolding",   url: "played" },
+    { when: "jan 22", venue: "Musikhuset",        city: "Aarhus",    url: "https://www.musikhuset.dk/kalender/tigeroak" },
+    { when: "jan 23", venue: "Urt",               city: "Thy",       url: "https://spillestedetthy.dk/?ytroute=%2Farrangementer%2F61943%2Ftigeroak%2F" },
+    { when: "jan 29", venue: "Tapperiet",         city: "Køge",      url: "https://www.ticketmaster.dk/event/953267318" },
+    { when: "jan 30", venue: "Templet",           city: "Lyngby",    url: "https://www.ticketmaster.dk/event/1862897397" },
+    { when: "feb 4",  venue: "Frølageret",        city: "Odense",    url: "https://kulturmaskinen.dk/events/tigeroak-1" },
+    { when: "feb 6",  venue: "Raschs Pakhuz",     city: "Rønne",     url: "https://musikhuzet.dk/kalender/tigeroak/" },
+    { when: "feb 27", venue: "Viruphuset",        city: "Hjortshøj", url: "https://place2book.com/da/sw2/sales/11s881hr3n" },
+  ];
+
+  const list = document.getElementById("shows-list");
+  shows.forEach(s => {
+    const row = document.createElement("div");
+    row.className = "show";
+
+    const label = `${s.when} — ${s.venue}, ${s.city}`;
+
+    if (s.url === "played") {
+      row.innerHTML = `<s class="played">${label}</s>`;
+    } else if (s.url === "free") {
+      row.innerHTML = `${label} <span class="soon">(free entry)</span>`;
+    } else if (s.url) {
+      row.innerHTML = `<a href="${s.url}" target="_blank" rel="noopener">${label}</a>`;
+    } else {
+      row.innerHTML = `${label} <span class="soon">(tickets soon)</span>`;
+    }
+
+    list.appendChild(row);
+  });
+</script>
+
+</body>
+</html>
